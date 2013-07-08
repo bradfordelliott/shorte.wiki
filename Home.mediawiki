@@ -1,210 +1,255 @@
 
----+ About the Shorte Language
----++ Document Structure
-<div><div style='margin-left:20px;background-color:#eee;border:1px solid #ccc;'>
-<!--
-# Document heading here
-\@doctitle My Title
-\@docsubtitle My Subtitle
+
+=About the Shorte Language=
+
+The Shorte language is a text based programming language used to generate documentation in a format that is familar to writing source code. It supports: 
+*include files for modularizing a document
+*conditional includes and conditional text
+*easy revision control and diffing of documentation
+*cross referencing of C source code
+
+
+==Document Structure==
+
+Shorte documents generally end with a .tpl extension and follow the format
+<pre># Document heading here
+@doctitle My Title
+@docsubtitle My Subtitle
 ...
 
 # The beginning of the body
-\@body
-\@h1 Some title here
+@body
+@h1 Some title here
 Some text here
-...
--->
-<span style="color:#c0c0c0;">001&nbsp;&nbsp;</span><span style="color:green;"># Document heading here</span><br/><span style='color:#c0c0c0;'>002&nbsp;&nbsp;</span><span>@doctitle</span>&nbsp;<span>My</span>&nbsp;<span>Title</span><br/><span style='color:#c0c0c0;'>003&nbsp;&nbsp;</span><span>@docsubtitle</span>&nbsp;<span>My</span>&nbsp;<span>Subtitle</span><br/><span style='color:#c0c0c0;'>004&nbsp;&nbsp;</span><span>...</span><br/><span style='color:#c0c0c0;'>005&nbsp;&nbsp;</span><br/><span style='color:#c0c0c0;'>006&nbsp;&nbsp;</span><span style="color:green;"># The beginning of the body</span><br/><span style='color:#c0c0c0;'>007&nbsp;&nbsp;</span><span>@body</span><br/><span style='color:#c0c0c0;'>008&nbsp;&nbsp;</span><span>@h1</span>&nbsp;<span>Some</span>&nbsp;<span>title</span>&nbsp;<span>here</span><br/><span style='color:#c0c0c0;'>009&nbsp;&nbsp;</span><span>Some</span>&nbsp;<span>text</span>&nbsp;<span>here</span><br/><span style='color:#c0c0c0;'>010&nbsp;&nbsp;</span><span>...</span><br/><span style='color:#c0c0c0;'>011&nbsp;&nbsp;</span></div></div>
----++ Shorte Comments
-<div><div style='margin-left:20px;background-color:#eee;border:1px solid #ccc;'>
-<!--
-# This is a single line comment
+...</pre>
+==Shorte Comments==
+
+Shorte currently only supports single line comments using the # character at the beginning of a line. 
+<pre># This is a single line comment
 # and a second line to the same single line comment
-This is not a comment
--->
-<span style="color:#c0c0c0;">001&nbsp;&nbsp;</span><span style="color:green;"># This is a single line comment</span><br/><span style='color:#c0c0c0;'>002&nbsp;&nbsp;</span><span style="color:green;"># and a second line to the same single line comment</span><br/><span style='color:#c0c0c0;'>003&nbsp;&nbsp;</span><span>This</span>&nbsp;<span>is</span>&nbsp;<span>not</span>&nbsp;<span>a</span>&nbsp;<span>comment</span><br/><span style='color:#c0c0c0;'>004&nbsp;&nbsp;</span></div></div>
----++ Shorte Tags
+This is not a comment</pre>If you want to use the # character elsewhere in the document it should normally be escaped with a \ character. This is not necessary inside source code blocks such as @c, @java, @python, etc. 
 
-Title: Shorte Supported Tags
-|*Tag* | *Description* | 
-| Document Metadata (only in document header) | 
-| @doctitle |  The title associated with the document | 
-| @docsubtitle |  The subtitle associated with the document | 
-| @docversion |  The version associatied with the document | 
-| @docnumber |  The number associated with the document | 
-| @docrevisions |  The revision history associated with the document | 
-|*Document Body* | 
-| Heading Tags | 
-| @h1 |  A top level header similar to H1 in HTML | 
-| @h2 |  A header similar to H2 in HTML | 
-| @h3 |  A header similar to H3 in HTML | 
-| @h4 |  A header similar to H4 in HTML | 
-| @h5 |  A header similar to H5 in HTML | 
-| Text Entry Tags | 
-| @text |  A document text block | 
-| @p |  A paragraph similar to the *P* tag from HTML | 
-| @pre |  A block of unformatted test similar to the *PRE* tag from HTML | 
-| @image |  An inline image | 
-| @ul |  An un-ordered list | 
-| @ol |  An ordered list | 
-| @table |  A table | 
-| @note |  A note | 
-| @question |  A question | 
-| @tbd |  A To Be Determined block | 
-| @struct |  A structure | 
-| @define |  A #define | 
-| @vector |   | 
-| @shell |   | 
-| @prototype |   | 
-| Source Code Tags | 
-| @c |  A block of C code | 
-| @d |  A block of D code | 
-| @bash |  A block of bash code | 
-| @python |  A block of python code | 
-| @sql |  A block of SQL code | 
-| @java |  A block of Java code | 
-| @tcl |  A block of TCL code | 
-| @vera |  A block of Vera code | 
-| @perl |  A block of Perl code | 
-| @code |  A block of unknown source code | 
-| @shorte |  A block of shorte code | 
-| Includes | 
-| @include |   | 
-| @include_child |   | 
-| Other Tags | 
-| @inkscape |   | 
-| @imagemap |   | 
-| @sequence |  Generate a sequence diagram | 
+==Shorte Tags==
 
----+ The Document Header
----+++@doctitle
----+++@docsubtitle
----+++@docversion
----+++@docnumber
----+++@docrevisions
----+ The Document Body
----++ Heading Tags
----+++@h1
-<div><div style='margin-left:20px;background-color:#eee;border:1px solid #ccc;'>
-<!--
-# An example header
-\@h1 This is an example header
-This is some text for the example header
--->
-<span style="color:#c0c0c0;">001&nbsp;&nbsp;</span><span style="color:green;"># An example header</span><br/><span style='color:#c0c0c0;'>002&nbsp;&nbsp;</span><span>@h1</span>&nbsp;<span>This</span>&nbsp;<span>is</span>&nbsp;<span>an</span>&nbsp;<span>example</span>&nbsp;<span>header</span><br/><span style='color:#c0c0c0;'>003&nbsp;&nbsp;</span><span>This</span>&nbsp;<span>is</span>&nbsp;<span>some</span>&nbsp;<span>text</span>&nbsp;<span>for</span>&nbsp;<span>the</span>&nbsp;<span>example</span>&nbsp;<span>header</span><br/><span style='color:#c0c0c0;'>004&nbsp;&nbsp;</span></div></div>
----+++@h2
-<div><div style='margin-left:20px;background-color:#eee;border:1px solid #ccc;'>
-<!--
-\@h1 This is an example header
+Shorte uses the @ character as a simple markup character. Wherever possible it attempts to avoid having an end character to make the document more readable and simplify typing. The document is entered by the use of tags that have the syntax @tag.
+The following table describes the tags currently supported by Shorte: 
+
+=The Document Header=
+
+
+===@doctitle===
+
+The @doctitle defines the title associated with the document. Only the first instance of this tag is used. If a second instance is encountered it will be ignored. 
+
+===@docsubtitle===
+
+The @docsubtitle defines a subtitle for the document. Only the first instance of this tag is used. If a second instance is encountered it will be ignored. 
+
+===@docversion===
+
+TBD
+
+===@docnumber===
+
+TBD
+
+===@docrevisions===
+
+TBD
+
+=The Document Body=
+
+
+==Heading Tags==
+
+Headings use the @hN format where *N* currently ranges from 1-5. 
+
+===@h1===
+
+The @h1 tag is the highest level header. It is similar in use to the H1 tag from HTML. 
+<pre># An example header
+@h1 This is an example header
+This is some text for the example header</pre>
+===@h2===
+
+The @h2 tag is a hierarchial header directly beneath the @h1 tag. It is similar to the H2 tag from HTML. 
+<pre>@h1 This is an example header
 
 # An example second level header
-\@h2 This is a sub header
-This is some text related to the sub @h1 tag.
--->
-<span style="color:#c0c0c0;">001&nbsp;&nbsp;</span><span>@h1</span>&nbsp;<span>This</span>&nbsp;<span>is</span>&nbsp;<span>an</span>&nbsp;<span>example</span>&nbsp;<span>header</span><br/><span style='color:#c0c0c0;'>002&nbsp;&nbsp;</span><br/><span style='color:#c0c0c0;'>003&nbsp;&nbsp;</span><span style="color:green;"># An example second level header</span><br/><span style='color:#c0c0c0;'>004&nbsp;&nbsp;</span><span>@h2</span>&nbsp;<span>This</span>&nbsp;<span>is</span>&nbsp;<span>a</span>&nbsp;<span>sub</span>&nbsp;<span>header</span><br/><span style='color:#c0c0c0;'>005&nbsp;&nbsp;</span><span>This</span>&nbsp;<span>is</span>&nbsp;<span>some</span>&nbsp;<span>text</span>&nbsp;<span>related</span>&nbsp;<span>to</span>&nbsp;<span>the</span>&nbsp;<span>sub</span>&nbsp;<span>@h1</span>&nbsp;<span>tag.</span><br/><span style='color:#c0c0c0;'>006&nbsp;&nbsp;</span></div></div>
----+++@h3
-<div><div style='margin-left:20px;background-color:#eee;border:1px solid #ccc;'>
-<!--
-\@h1 This is an example header
+@h2 This is a sub header
+This is some text related to the sub @h1 tag.</pre>
+===@h3===
 
-\@h2 This is a sub header
+The @h3 tag is a hierarchial header directly beneath the @h2 tag. It is similar to the H3 tag from HTML. 
+<pre>@h1 This is an example header
 
-\@h3 This is a third level header
-Some text related to this header
--->
-<span style="color:#c0c0c0;">001&nbsp;&nbsp;</span><span>@h1</span>&nbsp;<span>This</span>&nbsp;<span>is</span>&nbsp;<span>an</span>&nbsp;<span>example</span>&nbsp;<span>header</span><br/><span style='color:#c0c0c0;'>002&nbsp;&nbsp;</span><br/><span style='color:#c0c0c0;'>003&nbsp;&nbsp;</span><span>@h2</span>&nbsp;<span>This</span>&nbsp;<span>is</span>&nbsp;<span>a</span>&nbsp;<span>sub</span>&nbsp;<span>header</span><br/><span style='color:#c0c0c0;'>004&nbsp;&nbsp;</span><br/><span style='color:#c0c0c0;'>005&nbsp;&nbsp;</span><span>@h3</span>&nbsp;<span>This</span>&nbsp;<span>is</span>&nbsp;<span>a</span>&nbsp;<span>third</span>&nbsp;<span>level</span>&nbsp;<span>header</span><br/><span style='color:#c0c0c0;'>006&nbsp;&nbsp;</span><span>Some</span>&nbsp;<span>text</span>&nbsp;<span>related</span>&nbsp;<span>to</span>&nbsp;<span>this</span>&nbsp;<span>header</span><br/><span style='color:#c0c0c0;'>007&nbsp;&nbsp;</span></div></div>
----+++@h4
-<div><div style='margin-left:20px;background-color:#eee;border:1px solid #ccc;'>
-<!--
-\@h1 This is an example header
+@h2 This is a sub header
 
-\@h2 This is a sub header
+@h3 This is a third level header
+Some text related to this header</pre>
+===@h4===
 
-\@h3 This is a third level header
+The @h4 tag is a hierarchial header directly beneath the @h3 tag. It is similar to the H4 tag from HTML. 
+<pre>@h1 This is an example header
 
-\@h4 This is a fourth level header
-Some example text here
--->
-<span style="color:#c0c0c0;">001&nbsp;&nbsp;</span><span>@h1</span>&nbsp;<span>This</span>&nbsp;<span>is</span>&nbsp;<span>an</span>&nbsp;<span>example</span>&nbsp;<span>header</span><br/><span style='color:#c0c0c0;'>002&nbsp;&nbsp;</span><br/><span style='color:#c0c0c0;'>003&nbsp;&nbsp;</span><span>@h2</span>&nbsp;<span>This</span>&nbsp;<span>is</span>&nbsp;<span>a</span>&nbsp;<span>sub</span>&nbsp;<span>header</span><br/><span style='color:#c0c0c0;'>004&nbsp;&nbsp;</span><br/><span style='color:#c0c0c0;'>005&nbsp;&nbsp;</span><span>@h3</span>&nbsp;<span>This</span>&nbsp;<span>is</span>&nbsp;<span>a</span>&nbsp;<span>third</span>&nbsp;<span>level</span>&nbsp;<span>header</span><br/><span style='color:#c0c0c0;'>006&nbsp;&nbsp;</span><br/><span style='color:#c0c0c0;'>007&nbsp;&nbsp;</span><span>@h4</span>&nbsp;<span>This</span>&nbsp;<span>is</span>&nbsp;<span>a</span>&nbsp;<span>fourth</span>&nbsp;<span>level</span>&nbsp;<span>header</span><br/><span style='color:#c0c0c0;'>008&nbsp;&nbsp;</span><span>Some</span>&nbsp;<span>example</span>&nbsp;<span>text</span>&nbsp;<span>here</span><br/><span style='color:#c0c0c0;'>009&nbsp;&nbsp;</span></div></div>
----+++@h5
-<div><div style='margin-left:20px;background-color:#eee;border:1px solid #ccc;'>
-<!--
-\@h1 This is an example header
+@h2 This is a sub header
 
-\@h2 This is a sub header
+@h3 This is a third level header
 
-\@h3 This is a third level header
+@h4 This is a fourth level header
+Some example text here</pre>
+===@h5===
 
-\@h4 This is a fourth level header
+The @h5 tag is a hierarchial header directly beneath the @h4 tag. It is similar to the H5 tag from HTML. 
+<pre>@h1 This is an example header
 
-\@h5 This is a fifth level header
-Some example text here
--->
-<span style="color:#c0c0c0;">001&nbsp;&nbsp;</span><span>@h1</span>&nbsp;<span>This</span>&nbsp;<span>is</span>&nbsp;<span>an</span>&nbsp;<span>example</span>&nbsp;<span>header</span><br/><span style='color:#c0c0c0;'>002&nbsp;&nbsp;</span><br/><span style='color:#c0c0c0;'>003&nbsp;&nbsp;</span><span>@h2</span>&nbsp;<span>This</span>&nbsp;<span>is</span>&nbsp;<span>a</span>&nbsp;<span>sub</span>&nbsp;<span>header</span><br/><span style='color:#c0c0c0;'>004&nbsp;&nbsp;</span><br/><span style='color:#c0c0c0;'>005&nbsp;&nbsp;</span><span>@h3</span>&nbsp;<span>This</span>&nbsp;<span>is</span>&nbsp;<span>a</span>&nbsp;<span>third</span>&nbsp;<span>level</span>&nbsp;<span>header</span><br/><span style='color:#c0c0c0;'>006&nbsp;&nbsp;</span><br/><span style='color:#c0c0c0;'>007&nbsp;&nbsp;</span><span>@h4</span>&nbsp;<span>This</span>&nbsp;<span>is</span>&nbsp;<span>a</span>&nbsp;<span>fourth</span>&nbsp;<span>level</span>&nbsp;<span>header</span><br/><span style='color:#c0c0c0;'>008&nbsp;&nbsp;</span><br/><span style='color:#c0c0c0;'>009&nbsp;&nbsp;</span><span>@h5</span>&nbsp;<span>This</span>&nbsp;<span>is</span>&nbsp;<span>a</span>&nbsp;<span>fifth</span>&nbsp;<span>level</span>&nbsp;<span>header</span><br/><span style='color:#c0c0c0;'>010&nbsp;&nbsp;</span><span>Some</span>&nbsp;<span>example</span>&nbsp;<span>text</span>&nbsp;<span>here</span><br/><span style='color:#c0c0c0;'>011&nbsp;&nbsp;</span></div></div>
----++ Text Entry Tags
----+++@text
-<div><div style='margin-left:20px;background-color:#eee;border:1px solid #ccc;'>
-<!--
-blah blah blah
+@h2 This is a sub header
+
+@h3 This is a third level header
+
+@h4 This is a fourth level header
+
+@h5 This is a fifth level header
+Some example text here</pre>
+==Text Entry Tags==
+
+
+===@text===
+
+The @text tag creates a text block that is automatically parsed for things like bullets, indentation, or blocks of code. 
+<pre>blah blah blah
 
 - An multi-level list
   - A second level in the list
     - A third level in the list
 
-Another paragraph with \@\{hl, some inlined styling\} and
+Another paragraph with @{hl, some inlined styling} and
 
 - A second list
 
 {{
 and a block of code
-}}
--->
-<span style="color:#c0c0c0;">001&nbsp;&nbsp;</span><span>blah</span>&nbsp;<span>blah</span>&nbsp;<span>blah</span><br/><span style='color:#c0c0c0;'>002&nbsp;&nbsp;</span><br/><span style='color:#c0c0c0;'>003&nbsp;&nbsp;</span><span>-</span>&nbsp;<span>An</span>&nbsp;<span>multi-level</span>&nbsp;<span>list</span><br/><span style='color:#c0c0c0;'>004&nbsp;&nbsp;</span>&nbsp;&nbsp;<span>-</span>&nbsp;<span>A</span>&nbsp;<span>second</span>&nbsp;<span>level</span>&nbsp;<span>in</span>&nbsp;<span>the</span>&nbsp;<span>list</span><br/><span style='color:#c0c0c0;'>005&nbsp;&nbsp;</span>&nbsp;&nbsp;&nbsp;&nbsp;<span>-</span>&nbsp;<span>A</span>&nbsp;<span>third</span>&nbsp;<span>level</span>&nbsp;<span>in</span>&nbsp;<span>the</span>&nbsp;<span>list</span><br/><span style='color:#c0c0c0;'>006&nbsp;&nbsp;</span><br/><span style='color:#c0c0c0;'>007&nbsp;&nbsp;</span><span>Another</span>&nbsp;<span>paragraph</span>&nbsp;<span>with</span>&nbsp;<span>@{hl</span><span>,</span>&nbsp;<span>some</span>&nbsp;<span>inlined</span>&nbsp;<span>styling}</span>&nbsp;<span>and</span><br/><span style='color:#c0c0c0;'>008&nbsp;&nbsp;</span><br/><span style='color:#c0c0c0;'>009&nbsp;&nbsp;</span><span>-</span>&nbsp;<span>A</span>&nbsp;<span>second</span>&nbsp;<span>list</span><br/><span style='color:#c0c0c0;'>010&nbsp;&nbsp;</span><br/><span style='color:#c0c0c0;'>011&nbsp;&nbsp;</span><span>{{</span><br/><span style='color:#c0c0c0;'>012&nbsp;&nbsp;</span><span>and</span>&nbsp;<span>a</span>&nbsp;<span>block</span>&nbsp;<span>of</span>&nbsp;<span>code</span><br/><span style='color:#c0c0c0;'>013&nbsp;&nbsp;</span><span>}}</span><br/><span style='color:#c0c0c0;'>014&nbsp;&nbsp;</span></div></div>
----+++@p
----+++@pre
-<div><div style='margin-left:20px;background-color:#eee;border:1px solid #ccc;'>
-<!--
-\@pre
+}}</pre>When rendered we get something that looks like this:
+blah blah blah
+
+*An multi-level list**A second level in the list***A third level in the list
+
+
+
+Another paragraph with @{hl, With some inlined styling} and
+
+*A second list
+
+
+and a block of code
+ 
+
+===@p===
+
+The @p tag is used to create a paragraph. It is similar to the *P* tag in HTML. 
+
+===@pre===
+
+The @pre tag creates a block of unformatted text
+<pre>@pre
 This is a test
   this is a test
-    this is also a test
--->
-<span style="color:#c0c0c0;">001&nbsp;&nbsp;</span><span>@pre</span><br/><span style='color:#c0c0c0;'>002&nbsp;&nbsp;</span><span>This</span>&nbsp;<span>is</span>&nbsp;<span>a</span>&nbsp;<span>test</span><br/><span style='color:#c0c0c0;'>003&nbsp;&nbsp;</span>&nbsp;&nbsp;<span>this</span>&nbsp;<span>is</span>&nbsp;<span>a</span>&nbsp;<span>test</span><br/><span style='color:#c0c0c0;'>004&nbsp;&nbsp;</span>&nbsp;&nbsp;&nbsp;&nbsp;<span>this</span>&nbsp;<span>is</span>&nbsp;<span>also</span>&nbsp;<span>a</span>&nbsp;<span>test</span><br/><span style='color:#c0c0c0;'>005&nbsp;&nbsp;</span></div></div>
+    this is also a test</pre>When rendered it will look like:
 <pre style='margin-left:30px;'>This is a test this is a test this is also a test</pre>
----+++@image
----+++@ul
----+++@ol
----+++@table
----+++@note
----+++@tbd
----+++@question
----+++@tbd
----+++@struct
----+++@define
----+++@vector
----+++@shell
----+++@prototype
----++ Source Code Tags
----+++@c
----+++@d
----+++@bash
----+++@python
----+++@sql
----+++@java
----+++@tcl
----+++@vera
----+++@perl
----+++@code
----+++@shorte
----++ Includes
 
-|*Include* | *Description* | 
-| @include |  A normal include - interrupts any conditional text flow | 
-| @include_child |  A child include - obeys conditional text flow cascading rules | 
+===@image===
 
----+++@include
----+++@include_child
----++ Other Tags
----+++@inkscape
----+++@imagemap
----+++@sequence
+The @image tag is used to include an image. Recommended image formats currently included .jpg or .png. 
+
+===@ul===
+
+
+===@ol===
+
+
+===@table===
+
+
+===@note===
+
+
+===@tbd===
+
+
+===@question===
+
+
+===@tbd===
+
+
+===@struct===
+
+
+===@define===
+
+
+===@vector===
+
+
+===@shell===
+
+
+===@prototype===
+
+
+==Source Code Tags==
+
+
+===@c===
+
+
+===@d===
+
+
+===@bash===
+
+
+===@python===
+
+
+===@sql===
+
+
+===@java===
+
+
+===@tcl===
+
+
+===@vera===
+
+
+===@perl===
+
+
+===@code===
+
+
+===@shorte===
+
+
+==Includes==
+
+Shorte supports include files using either of the following tags:
+
+===@include===
+
+
+===@include_child===
+
+
+==Other Tags==
+
+
+===@inkscape===
+
+
+===@imagemap===
+
+
+===@sequence===
