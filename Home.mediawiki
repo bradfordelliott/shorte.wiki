@@ -34,6 +34,198 @@ This is not a comment</pre>If you want to use the # character elsewhere in the d
 Shorte uses the @ character as a simple markup character. Wherever possible it attempts to avoid having an end character to make the document more readable and simplify typing. The document is entered by the use of tags that have the syntax @tag.
 The following table describes the tags currently supported by Shorte: 
 
+{|
+! style="background-color:#c0c0c0;" colspan='1'|Tag
+! style="background-color:#c0c0c0;" colspan='1'|Description
+
+|-
+| style="background-color:#a0a0a0;" colspan='2'|Document Metadata (only in document header)
+
+|-
+| @doctitle
+| The title associated with the document
+
+|-
+| @docsubtitle
+| The subtitle associated with the document
+
+|-
+| @docversion
+| The version associatied with the document
+
+|-
+| @docnumber
+| The number associated with the document
+
+|-
+| @docrevisions
+| The revision history associated with the document
+
+|-
+! style="background-color:#c0c0c0;" colspan='2'|Document Body
+
+|-
+! style="background-color:#a0a0a0;" colspan='2'|Heading Tags
+
+|-
+| @h1
+| A top level header similar to H1 in HTML
+
+|-
+| @h2
+| A header similar to H2 in HTML
+
+|-
+| @h3
+| A header similar to H3 in HTML
+
+|-
+| @h4
+| A header similar to H4 in HTML
+
+|-
+| @h5
+| A header similar to H5 in HTML
+
+|-
+! style="background-color:#a0a0a0;" colspan='2'|Text Entry Tags
+
+|-
+| @text
+| A document text block
+
+|-
+| @p
+| A paragraph similar to the *P* tag from HTML
+
+|-
+| @pre
+| A block of unformatted test similar to the *PRE* tag from HTML
+
+|-
+| @image
+| An inline image
+
+|-
+| @ul
+| An un-ordered list
+
+|-
+| @ol
+| An ordered list
+
+|-
+| @table
+| A table
+
+|-
+| @note
+| A note
+
+|-
+| @question
+| A question
+
+|-
+| @tbd
+| A To Be Determined block
+
+|-
+| @struct
+| A structure
+
+|-
+| @define
+| A #define
+
+|-
+| @vector
+| 
+
+|-
+| @shell
+| 
+
+|-
+| @prototype
+| 
+
+|-
+! style="background-color:#a0a0a0;" colspan='2'|Source Code Tags
+
+|-
+| @c
+| A block of C code
+
+|-
+| @d
+| A block of D code
+
+|-
+| @bash
+| A block of bash code
+
+|-
+| @python
+| A block of python code
+
+|-
+| @sql
+| A block of SQL code
+
+|-
+| @java
+| A block of Java code
+
+|-
+| @tcl
+| A block of TCL code
+
+|-
+| @vera
+| A block of Vera code
+
+|-
+| @perl
+| A block of Perl code
+
+|-
+| @code
+| A block of unknown source code
+
+|-
+| @shorte
+| A block of shorte code
+
+|-
+! style="background-color:#a0a0a0;" colspan='2'|Includes
+
+|-
+| @include
+| 
+
+|-
+| @include_child
+| 
+
+|-
+! style="background-color:#a0a0a0;" colspan='2'|Other Tags
+
+|-
+| @inkscape
+| 
+
+|-
+| @imagemap
+| 
+
+|-
+| @sequence
+| Generate a sequence diagram
+
+|-
+|}
+
 =The Document Header=
 
 
@@ -237,6 +429,21 @@ The @image tag is used to include an image. Recommended image formats currently 
 
 Shorte supports include files using either of the following tags:
 
+{|
+! style="background-color:#c0c0c0;" colspan='1'|Include
+! style="background-color:#c0c0c0;" colspan='1'|Description
+
+|-
+| @include
+| A normal include - interrupts any conditional text flow
+
+|-
+| @include_child
+| A child include - obeys conditional text flow cascading rules
+
+|-
+|}
+
 ===@include===
 
 
@@ -253,3 +460,4 @@ Shorte supports include files using either of the following tags:
 
 
 ===@sequence===
+
