@@ -1,4 +1,3 @@
-
 =About the Shorte Language=
 
 The Shorte language is a text based programming language used to generate documentation in a format that is familar to writing source code. It supports: 
@@ -7,4 +6,7 @@ The Shorte language is a text based programming language used to generate docume
 *easy revision control and diffing of documentation
 *cross referencing of C source code
 
+For more information refer to:
+
+[[http://bradfordelliott.github.io/shorte/index.html]]
 
