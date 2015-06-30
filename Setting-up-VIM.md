@@ -1,5 +1,5 @@
 # Step 1: Linking .tpl Files
-Add the following line to your ~/.vimrc file:
+Add the following line to then end of your ~/.vimrc file:
 
     source ~/.vim/filetype.vim
 
