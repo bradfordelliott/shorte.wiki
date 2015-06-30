@@ -30,9 +30,9 @@ This is a text block with a list in it
 - 
 And this is another list with a checklist in it
 
-- one[]
-- two[]
--  three[]
+- one[ ]
+- two[ ]
+-  three[ ]
 
 ```c
 int main(void)
