@@ -41,7 +41,7 @@ And this is another list with a checklist in it
     - [x] six
 - seven
 
-This is some **bold** text and some *italic* text.
+This is some **bold** text, some *italic* text, and some ~~striked~~ text.
 
 
 ```c
