@@ -6,10 +6,17 @@
 
 
 # Heading 1
+This is the first level heading
+
+A second paragraph
 
 ## Heading 2
+This is a second level heading
+
+Another paragraph
 
 ### Heading 3
+This is a third level heading
 
 
  Heading 1      |  Heading 2    
@@ -26,12 +33,16 @@ This is a block of C code
 
 This is a text block with a list in it
 
+
 - one
   - two
   - three
 - 
 
+
 And this is another list with a checklist in it
+
+
 
 - [ ] one
 - [ ] two
@@ -41,7 +52,9 @@ And this is another list with a checklist in it
     - [x] six
 - seven
 
+
 This is some **bold** text, some *italic* text, and some ~~striked~~ text.
+
 
 
 ```c
