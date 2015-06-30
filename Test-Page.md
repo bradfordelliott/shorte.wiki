@@ -19,15 +19,18 @@ Subheading 1    | Subheading 2
  Data 3         |  Data 4       
  Data 5         |  Data 6       
 
+
 ```c
 This is a block of C code
 ```
+
 This is a text block with a list in it
 
 - one
   - two
   - three
 - 
+
 And this is another list with a checklist in it
 
 - [ ] one
@@ -38,9 +41,13 @@ And this is another list with a checklist in it
     - [x] six
 - seven
 
+This is some **bold** text and some *italic* text.
+
+
 ```c
 int main(void)
 {
     printf("Hello world!\n");
 }
 ```
+
