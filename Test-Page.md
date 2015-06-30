@@ -16,6 +16,8 @@
 ----------------|--------------------
 Subheading 1    | Subheading 2  
  Data 1         |  Data 2       
+ Data 3         |  Data 4       
+ Data 5         |  Data 6       
 
 ```c
 This is a block of C code
@@ -26,7 +28,11 @@ This is a text block with a list in it
   - two
   - three
 - 
-And this is some more text
+And this is another list with a checklist in it
+
+- one[]
+- two[]
+-  three[]
 
 ```c
 int main(void)
@@ -34,8 +40,3 @@ int main(void)
     printf("Hello world!\n");
 }
 ```
-
-- [x] @mentions, #refs, [links](), **formatting**, and <del>tags</del> supported
-- [x] list syntax required (any unordered or ordered list supported)
-- [x] this is a complete item
-- [ ] this is an incomplete item
