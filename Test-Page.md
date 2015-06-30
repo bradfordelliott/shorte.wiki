@@ -32,7 +32,7 @@ And this is another list with a checklist in it
 
 - one [ ]
 - two [ ]
--  three [ ]
+  - three [ ]
 
 ```c
 int main(void)
