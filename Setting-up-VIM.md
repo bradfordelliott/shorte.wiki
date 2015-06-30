@@ -1,4 +1,4 @@
-The following page describes the steps involved in setting up code highlight for shorte files in vim.
+The following page describes the steps involved in setting up code highlight for shorte files in vim. The lexer for vim is fairly primitive at the moment.
 
 ## Step 1: Linking .tpl Files
 Add the following line to then end of your ~/.vimrc file:
