@@ -1,8 +1,8 @@
 This is an ordered list:
 
 1. One
-    a. Two
-    b. Three
+    1. Two
+    2. Three
 2. Four
 
 This is a variable list
