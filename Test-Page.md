@@ -78,7 +78,7 @@ This is an ordered list:
 This is a variable list
 
 <div>
-<div style='background-color:#f5f5f5;font-weight:bold'>A,B</div><div style='margin-left:30px;'>This is the definition of A,B and it contains
+<div style='background-color:#f5f5f5;font-weight:bold;'>A,B</div><div style='margin-left:30px;'>This is the definition of A,B and it contains
 some important information. It also includes a list
 
 - One
@@ -86,7 +86,7 @@ some important information. It also includes a list
 
 And a second paragraph
 
-</div><div style='background-color:#f5f5f5;font-weight:bold'>Two</div><div style='margin-left:30px;'>This is the definition of Two
+</div><div style='background-color:#f5f5f5;font-weight:bold;'>Two</div><div style='margin-left:30px;'>This is the definition of Two
 
 </div>
 </div>
