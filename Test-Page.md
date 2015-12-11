@@ -78,13 +78,17 @@ This is an ordered list:
 This is a variable list
 
 <div>
-<div class='shorte_variable_list'><div class='var_name'>A,B</div><div class='var_def'><div class='tblkps' >This is the definition of A,B and it contains
+<div style='background-color:#f5f5f5;font-weight:bold'>A,B</div><div style='margin-left:30px;'>This is the definition of A,B and it contains
 some important information. It also includes a list
+
+- One
+    - Two
+
+And a second paragraph
+
+</div><div style='background-color:#f5f5f5;font-weight:bold'>Two</div><div style='margin-left:30px;'>This is the definition of Two
+
 </div>
-<div class='tblkps' ></div>
-<ul><li> One <ul><li >Two</li> </ul></li></ul><div class='tblkps' >And a second paragraph</div>
-</div><div class='var_name'>Two</div><div class='var_def'><div class='tblkps' >This is the definition of Two</div>
-</div></div>
 </div>
 
 This is a block of source code:
