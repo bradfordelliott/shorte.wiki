@@ -62,7 +62,9 @@ It also contains a list:
 
 an inlined table:
 
+Heading One               |Heading Two              
 --------------------------|----------------
- Col 1                    | Col 2                   
-
+ Col 1                    | Col 2                       
  Col 3                    | Col 4                   
+
+An inlined note
